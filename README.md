@@ -24,6 +24,6 @@
 
 <div align="center">
  
-On the nice list of (PT-OF-CHRISTMAS)[https://github.com/PT-OF-CHRISTMAS], THANK YOU SANTA 🎅❄️
+On the nice list of [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS), THANK YOU SANTA 🎅❄️
 
 </div>
