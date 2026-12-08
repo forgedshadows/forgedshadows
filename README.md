@@ -9,17 +9,12 @@
 </div>
 
 <div align="center">
-  
-  ☆ [HeadlessDemiurge](https://github.com/HeadlessDemiurge) [mirashiny](https://github.com/mirashiny) ⁠☆
-</div>
-
-<div align="center">
  
 **FREQUENT FRIENDS + MENTIONED BY:**
 
 <div align="center">
   
-  [knittedknight](https://github.com/knittedknight) [Draco-Marco](https://github.com/Draco-Marco) [bullet4myvalentinee](https://github.com/bullet4myvalentinee) [CherrieJam](https://github.com/CherrieJam) [CosmeticStar](https://github.com/CosmeticStar) [optimus-pax](https://github.com/optimus-pax) [GreenBalloonPHIGHTING](https://github.com/GreenBalloonPHIGHTING) [DWN-Infinity](https://github.com/DWN-Infinity) [carkali](https://github.com/carkali) [CrystalCarnivore](https://github.com/CrystalCarnivore) [AmysBakingShow](https://github.com/AmysBakingShow) [KilometerPROWLER](https://github.com/KilometerPROWLER) [hottopicxz](https://github.com/hottopicxz) [fishysticks22](https://github.com/fishysticks22) [redsundeww](https://github.com/redsundeww)
+  [knittedknight](https://github.com/knittedknight) [Draco-Marco](https://github.com/Draco-Marco) [bullet4myvalentinee](https://github.com/bullet4myvalentinee) [CherrieJam](https://github.com/CherrieJam) [CosmeticStar](https://github.com/CosmeticStar) [optimus-pax](https://github.com/optimus-pax) [GreenBalloonPHIGHTING](https://github.com/GreenBalloonPHIGHTING) [DWN-Infinity](https://github.com/DWN-Infinity) [carkali](https://github.com/carkali) [CrystalCarnivore](https://github.com/CrystalCarnivore) [AmysBakingShow](https://github.com/AmysBakingShow) [KilometerPROWLER](https://github.com/KilometerPROWLER) [hottopicxz](https://github.com/hottopicxz) [fishysticks22](https://github.com/fishysticks22) [redsundeww](https://github.com/redsundeww) [HeadlessDemiurge](https://github.com/HeadlessDemiurge) [mirashiny](https://github.com/mirashiny)
 </div>
 
 <div align="center">
