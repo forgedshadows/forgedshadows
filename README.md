@@ -27,4 +27,6 @@
  
 On the nice list of [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS), THANK YOU SANTA 🎅❄️
 
+`thank you so much for signing my tree guys, please i lowkey sob reading such beautiful words yall are so kind to me!!!! im not the best of the words butttt... i appreciate SO MUCH for being an amazing friend to you guys this is so cute. thank you guys i love you gang/p!!!!!!`
+
 </div>
