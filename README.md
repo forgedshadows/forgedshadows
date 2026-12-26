@@ -8,25 +8,27 @@
   **( ˶˘ ³˘(ˊᗜˋ\*) ♡ [fallenssoul](https://github.com/fallenssoul), my darling.**
 </div>
 
-<div align="center">
-
-<div align="center">
- <details>
- <summary>
-
+ <div align="center"> <details> <summary>
   
-  **FREQUENT FRIENDS + MENTIONED BY**
+  **My wonderful friends!!**
   
  </summary>
-  
-  [knittedknight](https://github.com/knittedknight) [Draco-Marco](https://github.com/Draco-Marco) [bullet4myvalentinee](https://github.com/bullet4myvalentinee) [CherrieJam](https://github.com/CherrieJam) [CosmeticStar](https://github.com/CosmeticStar) [optimus-pax](https://github.com/optimus-pax) [GreenBalloonPHIGHTING](https://github.com/GreenBalloonPHIGHTING) [DWN-Infinity](https://github.com/DWN-Infinity) [carkali](https://github.com/carkali) [CrystalCarnivore](https://github.com/CrystalCarnivore) [AmysBakingShow](https://github.com/AmysBakingShow) [KilometerPROWLER](https://github.com/KilometerPROWLER) [hottopicxz](https://github.com/hottopicxz) [fishysticks22](https://github.com/fishysticks22) [redsundeww](https://github.com/redsundeww) [HeadlessDemiurge](https://github.com/HeadlessDemiurge) [mirashiny](https://github.com/mirashiny)
+ 
+[knittedknight](https://github.com/knittedknight) [Draco-Marco](https://github.com/Draco-Marco) [bullet4myvalentinee](https://github.com/bullet4myvalentinee) [CherrieJam](https://github.com/CherrieJam) [CosmeticStar](https://github.com/CosmeticStar) [optimus-pax](https://github.com/optimus-pax) [GreenBalloonPHIGHTING](https://github.com/GreenBalloonPHIGHTING) [DWN-Infinity](https://github.com/DWN-Infinity) [carkali](https://github.com/carkali) [CrystalCarnivore](https://github.com/CrystalCarnivore) [AmysBakingShow](https://github.com/AmysBakingShow) [KilometerPROWLER](https://github.com/KilometerPROWLER) [hottopicxz](https://github.com/hottopicxz) [fishysticks22](https://github.com/fishysticks22) [redsundeww](https://github.com/redsundeww) [HeadlessDemiurge](https://github.com/HeadlessDemiurge) [mirashiny](https://github.com/mirashiny)
+</details>
+
+<details> <summary>
+
+**Nominated as Pony Town's Rumia!**
+
+</summary>
+
+[@pt-hall-of-media](https://github.com/pt-hall-of-media) [@Knox-Event](https://github.com/Knox-Event) [@pt-everypony](https://github.com/pt-everypony) [@pony-town-nominations](pony-town-nominations) [~~@Ponytowns-rewards~~](https://github.com/selfpreservation8) [@THE-TEMPIST](https://github.com/THE-TEMPIST) [@pt-fandom](https://github.com/pt-fandom) [@pt-inferno](https://github.com/pt-inferno)
 </div>
 </details>
 
 <div align="center">
  
 On the nice list of [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS), THANK YOU SANTA 🎅❄️
-
-`thanks to people who sign my tree, please don't make me cry, i was literally sobbing while reading such beautiful words you guys wrote for me. yall are so VERY kind to me!!!! im not the best of using very nice words butttt... i appreciate SO MUCH for being an amazing friend to you guys this is so cute. thank you SO SO MUCH guys i love you gang/p!!!!!!`
 
 </div>
